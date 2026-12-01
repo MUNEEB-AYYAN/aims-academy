@@ -13,7 +13,8 @@ export default function App() {
     <>
       <Navbar />
       <main>
-        <Hero /><Courses /><Batches /><Why /><Founders /><Enquiry /><Contact />
+        Hello World
+        {/* <Hero /><Courses /><Batches /><Why /><Founders /><Enquiry /><Contact /> */}
       </main>
       <Footer />
     </>
