@@ -14,7 +14,7 @@ export default function App() {
       <Navbar />
       <main>
         Hello World
-        {/* <Hero /><Courses /><Batches /><Why /><Founders /><Enquiry /><Contact /> */}
+        <Hero /><Courses /><Batches /><Why /><Founders /><Enquiry /><Contact />
       </main>
       <Footer />
     </>
